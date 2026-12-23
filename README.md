@@ -65,7 +65,7 @@ This project is non-commercial and intended for personal or educational use only
 If you have any questions or need further assistance, feel free to contact me:
 
 - **Name:** Hari Veerendranath Venkata Sathwik
-- **Email:** hvvsathwik27@gmail.com
+- **Email:** veerhari56@gmail.com
 - **GitHub:** [HVVSATHWIK](https://github.com/HVVSATHWIK)
 
 ⭐ If you like this project, consider giving it a star!
